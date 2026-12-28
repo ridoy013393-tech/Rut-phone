@@ -1,0 +1,6 @@
+{
+  "name": "RootGuru",
+  "description": "Bengali A-to-Z Android rooting guide, live device root/bootloader inspector, brand unlock instructions, and ADB/Fastboot command companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

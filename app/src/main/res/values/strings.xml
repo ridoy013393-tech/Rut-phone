@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">RootGuru</string>
+    <string name="app_tagline">A–Z রুট গাইড ও ডিভাইস পরীক্ষক</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_guide">A–Z গাইড</string>
+    <string name="nav_brands">ব্র্যান্ড</string>
+    <string name="nav_tools">কমান্ড</string>
+
+    <!-- Home -->
+    <string name="hero_badge">লাইভ ডায়াগনস্টিক</string>
+    <string name="hero_title">স্মার্টফোন রুট\nA–Z গাইড ও চেকার</string>
+    <string name="hero_subtitle">কোনো ভুয়া দাবি নয় — আসল ডিভাইস তথ্য, নিরাপদ ধাপ ও কমান্ড ভল্ট।</string>
+    <string name="status_rooted">রুট অ্যাক্সেস শনাক্ত হয়েছে</string>
+    <string name="status_not_rooted">রুট করা নেই (স্টক সিস্টেম)</string>
+    <string name="action_recheck">আবার যাচাই</string>
+    <string name="action_checking">যাচাই হচ্ছে…</string>
+    <string name="action_start_guide">A–Z গাইড শুরু করুন</string>
+    <string name="action_copy_report">রিপোর্ট কপি</string>
+    <string name="action_share_report">শেয়ার</string>
+    <string name="action_open_dev">ডেভেলপার অপশন</string>
+    <string name="action_open_about">ফোন সম্পর্কে</string>
+
+    <string name="reality_title">গুরুত্বপূর্ণ বাস্তবতা</string>
+    <string name="reality_body">আধুনিক Android-এ (Verified Boot, SELinux ও লকড বুটলোডার) কোনো সাধারণ অ্যাপ একা নিজেই ফোনকে ১০০% অটোমেটিক রুট করতে পারে না। যারা \"১ ক্লিকে ১০০% রুট\" দাবি করে, সেগুলো অনিরাপদ বা ভুয়া। নিরাপদ ও আসল রুট করার জন্য বুটলোডার আনলক করে Magisk বা KernelSU দিয়ে প্যাচ করা boot/init_boot ইমেজ ফ্ল্যাশ করতে হয় — যার প্রতিটি ধাপ এই অ্যাপে A থেকে Z দেওয়া আছে।</string>
+
+    <!-- Guide -->
+    <string name="guide_header">A–Z রুট চেকলিস্ট</string>
+    <string name="guide_subtitle">প্রতিটি ধাপ শেষ করে টিক চিহ্ন দিন — অগ্রগতি ফোনে সংরক্ষিত থাকবে।</string>
+    <string name="guide_reset">রিসেট</string>
+    <string name="guide_reset_title">অগ্রগতি রিসেট করবেন?</string>
+    <string name="guide_reset_body">আপনার সব সম্পন্ন ধাপের টিক চিহ্ন মুছে যাবে।</string>
+    <string name="guide_cancel">বাতিল</string>
+    <string name="guide_confirm_reset">হ্যাঁ, রিসেট</string>
+
+    <!-- Brands -->
+    <string name="brands_header">ব্র্যান্ড-ভিত্তিক নির্দেশিকা</string>
+    <string name="brands_subtitle">আপনার ফোনের ব্র্যান্ড অনুযায়ী বুটলোডার আনলক ও রুট পদ্ধতি</string>
+    <string name="brands_search_hint">ব্র্যান্ড খুঁজুন (যেমন: Xiaomi, Samsung…)</string>
+    <string name="brands_detected">আপনার ফোন</string>
+    <string name="brands_empty">এই নামে কোনো ব্র্যান্ড পাওয়া যায়নি। অন্য নাম দিয়ে চেষ্টা করুন।</string>
+
+    <!-- Tools / Commands -->
+    <string name="tools_header">ADB ও Fastboot কমান্ড</string>
+    <string name="tools_subtitle">কম্পিউটার টার্মিনালে ব্যবহারের জন্য যাচাইকৃত কমান্ড কপি করুন</string>
+    <string name="tools_quick_actions">দ্রুত সেটিংস শর্টকাট</string>
+    <string name="copied_snackbar">ক্লিপবোর্ডে কপি হয়েছে</string>
+    <string name="copy_command_desc">কমান্ড কপি করুন</string>
+    <string name="settings_open_error">এই সেটিংস সরাসরি খোলা যায়নি। ম্যানুয়ালি Settings থেকে খুলুন।</string>
+
+    <!-- Theme -->
+    <string name="theme_toggle_desc">থিম পরিবর্তন করুন</string>
+    <string name="app_logo_desc">RootGuru অ্যাপ আইকন</string>
+    <string name="hero_banner_desc">স্মার্টফোন সিস্টেম আর্কিটেকচার ব্যানার</string>
+</resources>
